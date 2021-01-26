@@ -1,5 +1,3 @@
-# Gitflow Workflow
-
 ## Feature Development (Happy Path)
 
 1. Checkout to the “develop” branch locally
