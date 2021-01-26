@@ -53,3 +53,6 @@
 
 7. Push your feature branch back to Github.
    - `git push`
+
+## Reference
+- [Gitflow Workflow | Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
