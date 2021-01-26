@@ -1,9 +1,17 @@
+## Brief Description
+- The repo would have three kinds of branches: `master`, `develop`, and feature branches.
+- All feature developments would create new a feature branch from `develop`, and then merge the branch back to `develop` via creating a PR (Pull Request).
+- At the end of each sprint, 
+   1. a PR would be created to merge `develop` to `master`, and 
+   2. a version tag would be created in Github.
+
+
 ## Feature Development (Happy Path)
 
-1. Checkout to the “develop” branch locally
+1. Checkout to the `develop` branch locally
    - `git checkout develop`
 
-2. Create a new feature branch from “develop” locally
+2. Create a new feature branch from `develop` locally
    - `git checkout -b <your_feature_branch_name>`
 
 3. Do code changes & developments locally
@@ -21,7 +29,7 @@
 6. Wait for other teammates review your PR and approve it.
 
 7. If approved, merge it! 
-   - This would merge your feature branch into "develop"
+   - This would merge your feature branch into `develop`
 
 
 ## Handling Merge Conflicts
