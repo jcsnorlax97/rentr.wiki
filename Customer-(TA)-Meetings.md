@@ -8,6 +8,8 @@ NO MEETING
 - Date: Jan 26th (Tue), 2021
 - Time: 12.35pm - 12.45pm
 - Discussed Topics:
+   - <write_anything1>
+   - <write_anything2>
 
 ## Week 3
 
