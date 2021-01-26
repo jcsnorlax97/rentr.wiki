@@ -1,3 +1,5 @@
 - [Home](https://github.com/jcsnorlax97/rentr/wiki)
+- Meetings
+   - [Customer (TA) Meetings](https://github.com/jcsnorlax97/rentr/wiki/Customer-(TA)-Meetings)
 - Guidelines
    - [Gitflow Workflow](https://github.com/jcsnorlax97/rentr/wiki/Gitflow-Workflow)
