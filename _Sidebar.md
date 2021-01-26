@@ -1,0 +1,3 @@
+- [Home](https://github.com/jcsnorlax97/rentr/wiki)
+- Guidelines
+   - [Gitflow Workflow](https://github.com/jcsnorlax97/rentr/wiki/Gitflow-Workflow)
