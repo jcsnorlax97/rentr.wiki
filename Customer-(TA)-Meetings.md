@@ -2,7 +2,7 @@
 
 NO MEETING
 
-## Week 2
+## Week 2 (Requirement Specification)
 
 ### Sprint 1 - Meeting 1
 - Date: Jan 26th (Tue), 2021
