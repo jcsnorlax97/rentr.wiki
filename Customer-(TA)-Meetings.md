@@ -11,7 +11,7 @@ NO MEETING
    - We discussed our overall system and a few user stories with the TA.
    - We also discussed the technology we are using for this project.
    - After the discussion, he suggested us to use PostgreSQL as our app is relational and for MongoDB, it would be hard to connect. For Back-end, he 
-     suggested Java/Python but, depending on our implementation.
+     suggested Java/Python depending on our implementation.
    - Overall, he suggested not to plan anything which can be hard to implement.
 
 ## Week 3
