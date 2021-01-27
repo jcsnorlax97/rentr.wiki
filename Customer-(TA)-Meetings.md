@@ -8,8 +8,11 @@ NO MEETING
 - Date: Jan 26th (Tue), 2021
 - Time: 12.35pm - 12.45pm
 - Discussed Topics:
-   - <write_anything1>
-   - <write_anything2>
+   - We discussed our overall system and a few user stories with the TA.
+   - We also discussed the technology we are using for this project.
+   - After the discussion, he suggested us to use PostgreSQL as our app is relational and for MongoDB, it would be hard to connect. For Back-end, he 
+     suggested Java/Python but, depending on our implementation.
+   - Overall, he suggested not to plan anything which can be hard to implement.
 
 ## Week 3
 
