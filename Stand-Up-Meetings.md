@@ -33,12 +33,20 @@
    - User Stories (Estimates), 
    - Technologies (Git Workflow).
 
+##### (Thu) Jan 28th, 2021 (5.00pm-7.00pm)
+- Participant: Everyone
+- Discussed Topics:
+   - Project Summary,
+   - User Stories (Estimates), 
+   - Prepare questions to clarify with TAs,
+   - Book an appointment with TA (Ximing Dong) on (Fri) Jan 29th.
+
 ##### (Fri) Jan 29th, 2021 (1.45pm-2.15pm)
 - Participant: Everyone
 - Discussed Topics:
-   - Review on customer meeting with TA (Ximing Dong)
-   - User Stories (Acceptance Criteria)
-   - Team Name.
+   - Review on customer meeting with TA (Ximing Dong),
+   - User Stories (Acceptance Criteria),
+   - Team Name,
    - Technologies (PERN).
 - Todo:
    - Acceptance Criteria
@@ -52,3 +60,5 @@
    - Sending email to new member.
    - User Stories (Acceptance Criteria).
 - Next Meeting: (Tue) Feb 2nd, 2021 - 5.00pm
+
+##### (Tue) Feb 2nd, 2021 (5.00pm)
