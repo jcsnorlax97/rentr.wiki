@@ -51,7 +51,4 @@
 - Discussed Topics:
    - Sending email to new member.
    - User Stories (Acceptance Criteria).
-- Todo:
-   - Acceptance Criteria
-      - Each of us will write acceptance criteria for all user stories within the assigned feature.
-- Next Meeting: (Mon) Feb 01st, 2021 - 5.00pm
+- Next Meeting: (Tue) Feb 2nd, 2021 - 5.00pm
