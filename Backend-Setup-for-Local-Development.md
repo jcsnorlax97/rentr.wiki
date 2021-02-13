@@ -22,7 +22,7 @@
 3. `npm run dev`
 
 ### How to use the ESlint & fix all formatting issues?
-1. `npm run eslint:fix`
+1. `npm run lint:fix`
 
 ### How to run the test?
 1. `npm run test`
