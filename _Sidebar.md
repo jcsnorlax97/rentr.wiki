@@ -4,5 +4,7 @@
    - [Stand Up Meetings](https://github.com/jcsnorlax97/rentr/wiki/Stand-Up-Meetings)
 - Guidelines
    - [Gitflow Workflow](https://github.com/jcsnorlax97/rentr/wiki/Gitflow-Workflow)
+- Architecture
+   - Backend Architecture
 - Development
    - [Backend Local Development Setup](https://github.com/jcsnorlax97/rentr/wiki/Backend-Setup-for-Local-Development)
