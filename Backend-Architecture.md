@@ -8,5 +8,5 @@ N-layer architecture
 6. db
 
 Used Techniques
-- Dependency Injection: Aims to make unit testing easier.
+- Dependency Injection: Aims to make unit testing easier and smaller; Also help source codes to be less coupling to each other.
 
