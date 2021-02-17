@@ -8,3 +8,5 @@
    - [Backend Architecture (Draft)](https://github.com/jcsnorlax97/rentr/wiki/Backend-Architecture)
 - Development
    - [Backend Local Development Setup (Draft)](https://github.com/jcsnorlax97/rentr/wiki/Backend-Setup-for-Local-Development)
+- Testing
+   - [Backend Testing](https://github.com/jcsnorlax97/rentr/wiki/Backend-Testing)
