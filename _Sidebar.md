@@ -4,8 +4,11 @@
    - [Stand Up Meetings](https://github.com/jcsnorlax97/rentr/wiki/Stand-Up-Meetings)
 - Guidelines
    - [Gitflow Workflow](https://github.com/jcsnorlax97/rentr/wiki/Gitflow-Workflow)
-- Architecture
+- Design and Architecture
    - [Backend Architecture (Draft)](https://github.com/jcsnorlax97/rentr/wiki/Backend-Architecture)
+   - [Block diagram](https://github.com/jcsnorlax97/rentr/wiki/Block-diagram)
+   - [Class diagram](https://github.com/jcsnorlax97/rentr/wiki/Class-diagram)
+   - [Sequence diagram](https://github.com/jcsnorlax97/rentr/wiki/Sequence-diagram)
 - Development
    - [Backend Local Development Setup (Draft)](https://github.com/jcsnorlax97/rentr/wiki/Backend-Setup-for-Local-Development)
 - Testing
