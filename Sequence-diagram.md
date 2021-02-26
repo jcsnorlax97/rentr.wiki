@@ -1,4 +1,4 @@
-Issue #36 :
+Issue #36:
 ![](https://github.com/jcsnorlax97/rentr/blob/develop/designAndArchitecture/SignUp.png)
 
 Issue #35 :
@@ -7,5 +7,8 @@ Issue #35 :
 Issue #26 :
 ![](https://github.com/jcsnorlax97/rentr/blob/develop/designAndArchitecture/AddApartmentListings.png)
 
-Issues #27 :
+Issue #27 :
 ![](https://github.com/jcsnorlax97/rentr/blob/develop/designAndArchitecture/AddapartmentPhotos.png)
+
+Issue #23 :
+![](https://github.com/jcsnorlax97/rentr/blob/develop/designAndArchitecture/AddApatmentDetails.png)
