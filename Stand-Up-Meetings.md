@@ -201,5 +201,46 @@
   - (General) Update (i) meeting minutes in Wiki & source codes in develop, 
                      (ii) Team member roles (Front-end dev & Back-end devs). 
 
+### Week 5: meeting 2
 
+##### Feb 17th, 2021 (Wednesday)
+- Participants: all team members
 
+- What we discussed: 
+  - Discussed progress on dev tasks
+  - Assigned new dev tasks
+
+- TODO:
+  - Post method for login
+  - Unit tests
+  - Review existing pull requests
+  - Work on showing ad listings and pagination
+
+### Week 5: meeting 3
+
+##### Feb 19th, 2021 (Friday)
+- Participants: all team members
+
+- What we discussed: 
+  - Status check
+  - Future project tasks
+
+- TODO:
+  - Class and sequence diagrams
+  - Testing plan
+  - Completion of dev tasks
+
+### Week 6: meeting 1
+
+##### Feb 22nd, 2021 (Monday)
+- Participants: all team members
+
+- What we discussed: 
+  - Brief status check
+  - Most backend work done
+  - Some frontend work remaining
+
+- TODO:
+  - Continue/complete existing work
+  - Integration
+  - Testing
