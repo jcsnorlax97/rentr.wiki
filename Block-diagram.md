@@ -1,0 +1,1 @@
+![](https://github.com/jcsnorlax97/rentr/blob/develop/designAndArchitecture/rentr_sprint2_block_diagram_v3.jpg)
