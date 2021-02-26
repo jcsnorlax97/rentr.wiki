@@ -12,4 +12,5 @@
 - Development
    - [Backend Local Development Setup (Draft)](https://github.com/jcsnorlax97/rentr/wiki/Backend-Setup-for-Local-Development)
 - Testing
+   - [Testing Plan](https://github.com/jcsnorlax97/rentr/wiki/Testing-Plan)
    - [Backend Testing](https://github.com/jcsnorlax97/rentr/wiki/Backend-Testing)
