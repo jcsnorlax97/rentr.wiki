@@ -13,7 +13,7 @@
 ![](https://github.com/jcsnorlax97/rentr/blob/develop/designAndArchitecture/AddApartmentListings.png)
 
 ## As a landlord, I need to be able to specify details about my apartment.
-[Issue #23](https://github.com/jcsnorlax97/rentr/issues/23) :
+[Issue #66](https://github.com/jcsnorlax97/rentr/issues/66) :
 ![](https://github.com/jcsnorlax97/rentr/blob/develop/designAndArchitecture/AddApatmentDetails.png)
 
 ## As a landlord, I need to be able to specify details about my apartment.
