@@ -1,1 +1,1 @@
-Here is the Test plan: [pdf test](https://github.com/jcsnorlax97/rentr/blob/master/Documentation/Test_Plan.pdf) 
+[Here] is the Test plan: (https://github.com/jcsnorlax97/rentr/blob/master/Documentation/Test_Plan.pdf) 
