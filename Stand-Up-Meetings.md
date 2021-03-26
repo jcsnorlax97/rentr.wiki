@@ -168,6 +168,8 @@
   - Make rough website design visualization.
 
 
+## Sprint 2
+
 ### Week 4: meeting 1
 
 ##### Feb 9th, 2021 (Tuesday)
@@ -229,6 +231,24 @@
   - Class and sequence diagrams
   - Testing plan
   - Completion of dev tasks
+
+### Week 6: meeting 1
+
+##### Feb 22nd, 2021 (Monday)
+- Participants: all team members
+
+- What we discussed: 
+  - Brief status check
+  - Most backend work done
+  - Some frontend work remaining
+
+- TODO:
+  - Continue/complete existing work
+  - Integration
+  - Testing
+
+
+## Sprint 3
 
 ### Week 6: meeting 1
 
