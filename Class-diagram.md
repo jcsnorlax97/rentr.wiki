@@ -1,1 +1,1 @@
-![](https://github.com/jcsnorlax97/rentr/blob/develop/designAndArchitecture/classDiagram_rentr.jpeg)
+![](https://github.com/jcsnorlax97/rentr/blob/develop/designAndArchitecture/classDiagram_rentr_Updated.jpeg)
