@@ -249,17 +249,54 @@
 
 ## Sprint 3
 
-### Week 6: meeting 1
+### Week 7: meeting 1
 
-##### Feb 22nd, 2021 (Monday)
+##### March 1st, 2021 (Monday)
 - Participants: all team members
 
 - What we discussed: 
-  - Brief status check
-  - Most backend work done
-  - Some frontend work remaining
+  - User Story -> Task Breakdown
+    - Continuous vs Instant -> chose instant breakdown i.e. we make all user stories into dev tasks in the next 2 days instead of as we go.
+    - Back/Front end teams break down one UStory into DevTasks.
+      - Justin and Mike -> Search Feature
+      - Azizul and Nathan -> Modification
+      - Ronnie -> QnA -> Front End dev tasks Reviewed by Nathan and Mike
+    - Follow Justin's template in #sprint_3 for DevTasks
+    - Updated on Github issues By Wed 11:59 PM
+    - (Sidenote) We discussed Ronnie working on figuring out how to associate Users with Listings while the others convert US->DT but we decided against it. 
 
 - TODO:
-  - Continue/complete existing work
-  - Integration
-  - Testing
+    - Everything needs to be completed by Wed 5 PM
+    - Next Meetings: Tue March 2, 5:00 PM to assess the status and discuss any hurdles.
+
+### Week 7: meeting 2
+
+##### Mar 2, 2021 (Tuesday)
+- Participants: all team members
+
+- What we discussed: 
+  - Discussed status of UStory -> DTask conversions
+    - Possibility of front end implemented search
+      - Justin will proceed with analyzing back-end search functionality
+      - Mike will look into frontend implemented search
+  - Modification will need a new field with special visibilities
+    - Aziz will finalize backend modification
+    - Nathan will finalise frontend modification
+  - QnA has 3 core parts
+    - Ronnie will finalize backend tasks and attempt to make frontend tasks
+
+- TODO:
+  - Evaluate all tasks tomorrow and decide implementations
+  - Next Meeting: Wednesday, March 3, 5:00 PM
+
+### Week 7: meeting 3
+
+##### Mar 3, 2021 (Tuesday)
+- Participants: all team members
+
+- What we discussed: 
+  - Discussed all the dev tasks
+  - Evaluated them and finalized the implementation
+
+- TODO:
+  - Picking up the dev task that suits according to our choice
