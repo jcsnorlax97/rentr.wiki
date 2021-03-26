@@ -154,6 +154,7 @@
   - front-end design draft
   NEXT MEETING: (sun) feb 7th - 17.00
 
+## Sprint 2
 
 ### Week 3: meeting 6
 
@@ -167,8 +168,6 @@
   - Complete dev tasks breakdown.
   - Make rough website design visualization.
 
-
-## Sprint 2
 
 ### Week 4: meeting 1
 
