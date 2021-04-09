@@ -1,4 +1,4 @@
-## Welcome to the Rentr!
+Welcome to the Rentr!
 
 ## Team Members
 
